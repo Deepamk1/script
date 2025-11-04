@@ -12,4 +12,4 @@ else:
     print("No input given -- using default values:")
 print("script Name:",script_name)
 print("student name:",name)
-print("roll number:",roll no) 
+print("roll number:",rollno) 
